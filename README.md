@@ -81,7 +81,7 @@ Swiggy-Sales-Analysis/
 
 ## Dashboard Images
 
-![Swiggy Sales Dashboard](dashboard.png)
+![Swiggy Sales Dashboard](Swiggy%20Image.png)
 
 ## Author
 Pushkar Sharma
