@@ -79,9 +79,9 @@ Swiggy-Sales-Analysis/
 - The average customer rating was 4.34.
 - The dashboard provides monthly, daily, weekly and quarterly performance views.
 
-## Dashboard Preview
+## Dashboard Images
 
-[![Swiggy Sales Dashboard](Dashboard/Swiggy_Dashboard_Screenshot.png)](Dashboard/Swiggy_Dashboard.pdf)
+![Swiggy Sales Dashboard](dashboard.png)
 
 ## Author
 Pushkar Sharma
